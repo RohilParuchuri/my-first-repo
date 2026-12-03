@@ -1,3 +1,3 @@
 export type MoodProfile = { tags:string[]; cuisines:string[]; price:number[]; vibes:string[]; dishes:string[]; dietary:string[]; openLate:boolean; keywords:string[] };
 export type Restaurant = { id:string; name:string; lat:number; lon:number; cuisine:string; tags:string[]; price:number|null; rating:number|null; reviews:number|null; address:string; phone?:string; website?:string; hours?:string; openingHours?:string; image?:string; distance?:number; isOpen:boolean|null; score:number; why:string; osmUrl:string };
-export type PlaceLocation = { display_name:string; lat:number; lon:number; boundingbox:string[]; type?:string };
+export type PlaceLocation = { display_name:string; lat:number; lon:number; boundingbox:Array<string|number>; type?:string };
